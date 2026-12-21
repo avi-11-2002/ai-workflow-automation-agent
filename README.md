@@ -4,7 +4,7 @@ An automation that reads customer emails and Google Form messages, uses an AI mo
 
 **Built with:** n8n, Python (Flask), Groq LLM API (function calling), Google Sheets, Gmail, Telegram
 
-▶ **[https://github.com/user-attachments/assets/0651f0f5-f7e5-483a-84d1-23cf473d96b7](assets/demo.mp4)**
+https://github.com/user-attachments/assets/0651f0f5-f7e5-483a-84d1-23cf473d96b7
 
 ![Workflow canvas](assets/workflow_canvas.png)
 
